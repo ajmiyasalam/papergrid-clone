@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Top Heading Bar */
+.heading {
+  background-color: rgb(20, 18, 18);
+  color: white;
+  text-align: center;
+  padding:4px;
+}
+
+.heading:hover {
+  background-color: rgb(43, 42, 42);
+}
+
+/* Navigation Bar */
+.nav-container {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 150px;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-family: Tahoma, sans-serif;
+  font-weight: bold;
+  margin-right: 30px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-family: Tahoma, sans-serif;
+  margin-left: 20px;
+}
+
+.icon i {
+  color: white;
+  margin-left: 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Product Cards Section */
+.section-two {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns of equal width */
+  gap: 20px; /* space between card*/
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+
+.card-wrapper {
+  width: 80%;
+  margin: 10px;
+  overflow: hidden;
+  padding: 20px;
+  justify-content: center;
+}
+
+.set-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+}
+
+.set-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+.personContainer{
+display: flex;
+padding: 100px;
+
+}
+.image img{ 
+width: 400px;
+height: 450px;
+}
+.paragraph p{
+color: grey;
+font-weight: lighter;
+
+}
+.paragraph h1{
+font-weight: lighter;
+font-size: 25px;
+
+}
+.paragraph button{
+background-color: black;
+color: white;
+padding: 15px 40px;
+font-size: 20px;
+margin-top: 5px;
+
+}
+
+.paragraph{
+margin-left: 150px;
+}
+.paragraph button :hover{
+background-color: white;
+  
+}
+
+.contactcontainer{
+  display: flex;
+}
+.contact{
+background-color: black;
+color: white;
+padding:  100px 700px;
+text-align: center;
+
+}
+.contact p{
+  line-height: 30px;
+}
+.lastcontainer{
+  background-color: black;
+  color: white;
+  margin: 0%;
+  padding: 50px;
+  font-size: small;
+}
